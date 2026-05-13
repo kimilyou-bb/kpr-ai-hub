@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+*.log
+cloudflared.exe
+ngrok.exe
+ngrok.zip
+*.log
+tunnel.log
+serveo*.log
